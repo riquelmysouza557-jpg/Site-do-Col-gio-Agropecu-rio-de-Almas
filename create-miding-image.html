@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Criar Imagem Mineração</title>
+</head>
+<body>
+    <canvas id="miningCanvas" width="400" height="400"></canvas>
+    <script>
+        const canvas = document.getElementById('miningCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        // Fundo - céu e montanha
+        const gradient1 = ctx.createLinearGradient(0, 0, 0, 400);
+        gradient1.addColorStop(0, '#87CEEB');
+        gradient1.addColorStop(0.5, '#B8860B');
+        gradient1.addColorStop(1, '#8B4513');
+        ctx.fillStyle = gradient1;
+        ctx.fillRect(0, 0, 400, 400);
+        
+        // Montanha de minério
+        ctx.fillStyle = '#654321';
+        ctx.beginPath();
+        ctx.moveTo(0, 250);
+        ctx.lineTo(150, 100);
+        ctx.lineTo(300, 200);
+        ctx.lineTo(400, 250);
+        ctx.lineTo(400, 400);
+        ctx.lineTo(0, 400);
+        ctx.closePath();
+        ctx.fill();
+        
+        // Textura de rochas
+        ctx.fillStyle = '#4a3020';
+        for(let i = 0; i < 30; i++) {
+            const x = Math.random() * 400;
+            const y = 250 + Math.random() * 150;
+            ctx.fillRect(x, y, 15, 10);
+        }
+        
+        // Perfuratriz/Máquina de mineração
+        // Base da máquina
+        ctx.fillStyle = '#FFD700';
+        ctx.fillRect(80, 200, 100, 40);
+        
+        // Cabine
+        ctx.fillStyle = '#FFA500';
+        ctx.fillRect(90, 170, 50, 30);
+        
+        // Janela
+        ctx.fillStyle = '#87CEEB';
+        ctx.fillRect(95, 175, 40, 20);
+        
+        // Braço da perfuratriz
+        ctx.strokeStyle = '#FFD700';
+        ctx.lineWidth = 12;
+        ctx.beginPath();
+        ctx.moveTo(150, 200);
+        ctx.lineTo(180, 150);
+        ctx.lineTo(190, 120);
+        ctx.stroke();
+        
+        // Broca/Perfurador
+        ctx.strokeStyle = '#696969';
+        ctx.lineWidth = 6;
+        ctx.beginPath();
+        ctx.moveTo(190, 120);
+        ctx.lineTo(195, 80);
+        ctx.stroke();
+        
+        // Esteiras
+        ctx.fillStyle = '#2F4F4F';
+        ctx.fillRect(70, 235, 120, 10);
+        
+        // Rodas da esteira
+        for(let i = 0; i < 4; i++) {
+            ctx.beginPath();
+            ctx.arc(85 + i * 30, 240, 8, 0, Math.PI * 2);
+            ctx.fill();
+        }
+        
+        // Caminhão de mineração
+        ctx.fillStyle = '#FF6347';
+        ctx.fillRect(250, 220, 120, 50);
+        
+        // Cabine do caminhão
+        ctx.fillStyle = '#DC143C';
+        ctx.fillRect(330, 200, 40, 20);
+        
+        // Janela do caminhão
+        ctx.fillStyle = '#87CEEB';
+        ctx.fillRect(335, 205, 30, 10);
+        
+        // Rodas do caminhão
+        ctx.fillStyle = '#000000';
+        ctx.beginPath();
+        ctx.arc(270, 270, 20, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(350, 270, 20, 0, Math.PI * 2);
+        ctx.fill();
+        
+        // Aros das rodas
+        ctx.fillStyle = '#C0C0C0';
+        ctx.beginPath();
+        ctx.arc(270, 270, 10, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(350, 270, 10, 0, Math.PI * 2);
+        ctx.fill();
+        
+        // Minérios visíveis
+        ctx.fillStyle = '#FFD700';
+        ctx.beginPath();
+        ctx.arc(120, 280, 8, 0, Math.PI * 2);
+        ctx.fill();
+        
+        ctx.fillStyle = '#C0C0C0';
+        ctx.beginPath();
+        ctx.arc(160, 290, 6, 0, Math.PI * 2);
+        ctx.fill();
+        
+        ctx.fillStyle = '#B87333';
+        ctx.beginPath();
+        ctx.arc(200, 285, 7, 0, Math.PI * 2);
+        ctx.fill();
+        
+        // Poeira/Fumaça
+        ctx.fillStyle = 'rgba(150, 150, 150, 0.3)';
+        ctx.beginPath();
+        ctx.arc(195, 70, 20, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.arc(200, 60, 25, 0, Math.PI * 2);
+        ctx.fill();
+        
+        // Download automático
+        setTimeout(() => {
+            const link = document.createElement('a');
+            link.download = 'mineracao.jpg';
+            link.href = canvas.toDataURL('image/jpeg');
+            link.click();
+            alert('Imagem criada! Por favor, mova o arquivo "mineracao.jpg" para a pasta "escola-tecnica-agricola"');
+        }, 100);
+    </script>
+</body>
+</html>
