@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escola Técnica Agrícola - Inovação no Campo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-animated"></div>
+    
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <img src="logo.png" alt="Logo ETA" class="logo-image">
+                <h1>GTI - Colégio Estadual G.T.I agropecuário de Almas</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Início</a></li>
+                <li><a href="#cursos" class="nav-link">Cursos</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Cultivando o Futuro</h2>
+                <p class="hero-subtitle">Formando profissionais de excelência para o agronegócio moderno</p>
+                <button class="cta-button">Conheça Nossos Cursos</button>
+            </div>
+        </section>
+
+        <section id="cursos" class="courses-section">
+            <h2 class="section-title">Áreas de Especialização</h2>
+            <p class="section-subtitle">Clique em cada área para conhecer mais</p>
+            
+            <div class="circular-gallery">
+                <div class="gallery-item" data-course="agropecuaria">
+                    <div class="circular-image">
+                        <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=400&h=400&fit=crop" alt="Técnico em Agropecuária">
+                        <div class="image-overlay">
+                            <span class="overlay-icon">🐄</span>
+                        </div>
+                    </div>
+                    <h3 class="item-title">Técnico em Agropecuária</h3>
+                </div>
+
+                <div class="gallery-item" data-course="zootecnia">
+                    <div class="circular-image">
+                        <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?w=400&h=400&fit=crop" alt="Técnico em Zootecnia">
+                        <div class="image-overlay">
+                            <span class="overlay-icon">🐴</span>
+                        </div>
+                    </div>
+                    <h3 class="item-title">Técnico em Zootecnia</h3>
+                </div>
+
+                <div class="gallery-item" data-course="mineracao">
+                    <div class="circular-image">
+                        <img src="mineracao.jpg" alt="Técnico em Mineração">
+                        <div class="image-overlay">
+                            <span class="overlay-icon">⛏️</span>
+                        </div>
+                    </div>
+                    <h3 class="item-title">Técnico em Mineração</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="about-section">
+            <div class="about-content">
+                <h2 class="section-title">Sobre Nossa Escola</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="card-icon">📚</div>
+                        <h3>Ensino de Qualidade</h3>
+                        <p>Professores especializados e infraestrutura completa para seu aprendizado</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">🎓</div>
+                        <h3>Certificação Reconhecida</h3>
+                        <p>Diploma técnico reconhecido pelo MEC e valorizado no mercado</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">💼</div>
+                        <h3>Empregabilidade</h3>
+                        <p>98% dos nossos alunos empregados em até 6 meses após formatura</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section id="contato" class="contact-section">
+        <div class="contact-content">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="section-subtitle">Estamos prontos para atender você</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Telefone</h3>
+                    <p>Suporte Técnico:(63) 99252-6289</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>E-mail</h3>
+                    <p>contato@escolatecnica.edu.br</p>
+                    <p>secretaria@escolatecnica.edu.br</p>
+                </div>
+                
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Endereço</h3>
+                    <p>Colégio agropecuário de almas, Chácara Nova Lapa, Sem número, Setor primavera</p>
+                    <p>Almas - TO, Sep: 77310-000</p>
+                </div>
+            </div>
+            
+            <div class="contact-hours">
+                <h3>Horário de Atendimento</h3>
+                <p>Segunda a Sexta: 7h às 17h</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="courseModal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div class="modal-body">
+                <div class="modal-icon"></div>
+                <h2 class="modal-title"></h2>
+                <div class="modal-description"></div>
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <strong>Duração:</strong>
+                        <span class="duration"></span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Modalidade:</strong>
+                        <span class="mode"></span>
+                    </div>
+                    <div class="detail-item">
+                        <strong>Carga Horária:</strong>
+                        <span class="workload"></span>
+                    </div>
+                </div>
+                <ul class="modal-topics"></ul>
+                <button class="enroll-button">Inscreva-se Agora</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Escola Técnica Agrícola - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
